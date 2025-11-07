@@ -1,0 +1,10 @@
+C:\Users\MASSIVE\Desktop\project\estin _club\ESTIN Club\bin\Debug\ESTIN Club.exe.config
+C:\Users\MASSIVE\Desktop\project\estin _club\ESTIN Club\bin\Debug\ESTIN Club.exe
+C:\Users\MASSIVE\Desktop\project\estin _club\ESTIN Club\bin\Debug\ESTIN Club.pdb
+C:\Users\MASSIVE\Desktop\project\estin _club\ESTIN Club\obj\Debug\ESTIN Club.csproj.AssemblyReference.cache
+C:\Users\MASSIVE\Desktop\project\estin _club\ESTIN Club\obj\Debug\ESTIN_Club.Form1.resources
+C:\Users\MASSIVE\Desktop\project\estin _club\ESTIN Club\obj\Debug\ESTIN_Club.Properties.Resources.resources
+C:\Users\MASSIVE\Desktop\project\estin _club\ESTIN Club\obj\Debug\ESTIN Club.csproj.GenerateResource.cache
+C:\Users\MASSIVE\Desktop\project\estin _club\ESTIN Club\obj\Debug\ESTIN Club.csproj.CoreCompileInputs.cache
+C:\Users\MASSIVE\Desktop\project\estin _club\ESTIN Club\obj\Debug\ESTIN Club.exe
+C:\Users\MASSIVE\Desktop\project\estin _club\ESTIN Club\obj\Debug\ESTIN Club.pdb
